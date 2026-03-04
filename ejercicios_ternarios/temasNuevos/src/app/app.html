@@ -1,0 +1,15 @@
+<ul class="flex flex-col justify-center items-center ">
+    <li class="text-2xl font-bold">usuario</li>
+    <li *ngFor="let usuario of usuarios">id: {{usuario.id}} nombre: {{usuario.nombre}} </li>
+    <li class="text-2xl font-bold">Plantas</li>
+    <li *ngFor="let plantas of plantas">Numero: {{plantas.numero}} Plantas: {{plantas.planta}}</li>
+    <li class="text-2xl font-bold">Números</li>
+    <li *ngFor="let numero of numeros">{{numero.numero}}</li>
+    <li class="text-2xl font-bold">Letras</li>
+    <li *ngFor="let letra of letras">{{letra.letra}}</li>
+    <li class="text-2xl font-bold">Paises de Centroamérica</li>
+    <li *ngFor="let pais of paisesCa">{{pais.pais}}</li>
+</ul>
+
+
+<router-outlet />

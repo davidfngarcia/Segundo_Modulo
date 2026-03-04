@@ -1,0 +1,13 @@
+<style>
+    nav a.active{
+        color:white;
+        background-color: rgb(179, 229, 241);
+        padding: 10px;
+    }
+</style>
+
+
+<nav class="bg-blue-300 h-15 flex gap-15 justify-around items-center">
+    <a [routerLink]="['/']" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Usuario</a>
+    <a [routerLink]="['/producto']" [routerLinkActive]="['active']">Producto</a>
+</nav>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ejemplo de selectores CSS en JavaScript</title>
+</head>
+<body>
+  <div id="principal">
+    <p class="importante">Este es un párrafo.</p>
+    <p>Este es otro párrafo.</p>
+    <a href="#" class="enlace">Enlace</a>
+  </div>
+  <script>
+    // Acceder al primer elemento con la clase "importante"
+    const elementoImportante = document.querySelector(".importante");
+    console.log(elementoImportante.textContent); // Imprime: "Este es un párrafo."
+
+    // Acceder a todos los elementos con la clase "enlace"
+    const enlaces = document.querySelectorAll(".enlace");
+    enlaces.forEach(enlace => {
+      console.log(enlace.href); // Imprime: "#" (el valor del atributo href)
+    });
+
+    // Acceder a un elemento por su ID
+    const elementoPrincipal = document.querySelector("#principal");
+    console.log(elementoPrincipal.tagName); // Imprime: "DIV"
+
+    // Acceder a un elemento dentro de otro
+    const parrafoDentroDiv = document.querySelector("#principal p");
+    console.log(parrafoDentroDiv.textContent); // Imprime: "Este es un párrafo."
+  </script>
+</body>
+</html>

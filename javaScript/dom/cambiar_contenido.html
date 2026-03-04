@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Modificar DOM</title>
+</head>
+<body>
+
+<p id="miParrafo">Este es el texto original.</p>
+
+<button onclick="cambiarContenido()">Cambiar</button>
+
+<script>
+function cambiarContenido() {
+  let parrafo = document.getElementById("miParrafo");
+  parrafo.innerHTML = "¡Este es el nuevo contenido!";
+}
+</script>
+
+</body>
+</html>

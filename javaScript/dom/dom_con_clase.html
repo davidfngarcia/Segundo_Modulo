@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Acceso por clase</title>
+</head>
+<body>
+
+  <div class="mi-clase">Elemento 1</div>
+  <div class="mi-clase">Elemento 2</div>
+  <p class="mi-clase">Elemento 3</p>
+  <span id="otro-elemento">Elemento 4</span>
+
+  <script>
+    // Obtiene todos los elementos con la clase "mi-clase"
+    const elementosConClase = document.getElementsByClassName("mi-clase");
+
+    // Itera sobre la colección y muestra el contenido de cada elemento
+    for (let i = 0; i < elementosConClase.length; i++) {
+      console.log(elementosConClase[i].textContent);
+    }
+
+    // También puedes acceder a elementos individuales por índice
+    console.log(elementosConClase[0].textContent); // Muestra "Elemento 1"
+  </script>
+
+</body>
+</html>

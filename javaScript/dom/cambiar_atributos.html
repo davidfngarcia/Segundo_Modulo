@@ -1,0 +1,18 @@
+<img id="miImagen" src="imagen_original.jpg" alt="Descripción original">
+<button onclick="cambiarImagen()">Cambiar Imagen</button>
+
+<script>
+function cambiarImagen() {
+  const imagen = document.getElementById('miImagen');
+
+  // Cambiar el atributo src
+  imagen.setAttribute('src', 'imagen_nueva.jpg');
+
+  // Cambiar el atributo alt
+  imagen.setAttribute('alt', 'Nueva descripción');
+
+  // Obtener el valor del atributo alt
+  const altText = imagen.getAttribute('alt');
+  console.log('Texto alternativo:', altText);
+}
+</script>

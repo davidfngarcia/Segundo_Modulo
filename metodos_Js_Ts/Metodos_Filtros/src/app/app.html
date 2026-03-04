@@ -1,0 +1,60 @@
+<div class="min-h-screen bg-[#93e2e9] flex justify-center items-center gap-20">
+    <div class="w-full max-w-md bg-[#d4f7fa] p-4 rounded-xl shadow-md">
+        <form (ngSubmit)="onSubmit()" class="space-y-4">
+            <div>
+                <label for="nombre" class="block text-sm font-medium text-gray-800">Nombre Completo</label>
+                <input id="nombre" type="text" [(ngModel)]="nombre" name="nombre"
+                    class="mt-1 block w-full px-3 py-3 border-gray-500 text-gray-400 rounded-md shadow-sm focus:outline-none 
+                    focus:ring-blue-500 focus:border-blue-500"
+                    placeholder="nombre y apellido" required />
+            </div>
+
+            <div>
+                <label for="edad" class="block text-sm font-medium text-gray-800">Edad:</label>
+                <input id="edad" type="number" [(ngModel)]="edad" name="edad"
+                    class="mt-1 block w-full px-3 py-3 border-gray-500 text-gray-400 rounded-md shadow-sm focus:outline-none
+                     focus:ring-blue-500 focus:border-blue-500"
+                    placeholder="coloca tu edad" min="0" max="100" required />
+            </div>
+
+            <div>
+                <label for="nacionalidad" class="block text-sm font-medium text-gray-800">Nacionalidad</label>
+                <input id="nacionalidad" type="text" [(ngModel)]="nacionalidad" name="nacionalidad"
+                    class="mt-1 block w-full px-3 py-3 border-gray-500 text-gray-400 rounded-md shadow-sm focus:outline-none
+                     focus:ring-blue-500 focus:border-blue-500"
+                    placeholder="escribe tu nacionalidad" required />
+            </div>
+
+            <button type=" submit"
+                class="w-full bg-[#8bbaf7] text-white px-4 rounded-md hover:bg-[#2a7ae2] focus:outline-none focus:ring-2
+                 focus:ring-blue-400 focus:ring-offset-2">
+                Agregar Persona
+            </button>
+        </form>
+    </div>
+
+    <div class="overflow-y-auto bg-[#b5e7f3]  h-auto w-130 rounded-2xl flex flex-col justify-center items-center ">
+        <h2 class="text-xl font-semibold my-3 ">Personas agregadas</h2>
+        <ul class="space-y-2 flex flex-col justify-center items-center">
+            <li 
+            *ngFor="let i of personas; let idx = index" class="bg-[#bef5f0] h-auto w-80 rounded shadow-sm border-gray-300 flex justify-center items-center flex-col  ">
+                <span class="font-medium">{{i.nombre}}</span><br>
+                <span >Edad: {{i.edad}} años</span><br>
+                <span >{{i.nacionalidad}}</span>
+            </li>
+        </ul>
+    </div>
+
+    <div class="flex flex-col gap-5">
+        <button class="bg-[#8bbaf7] border w-45 text-base font-bold rounded-md hover:bg-[#2a7ae2] hover:text-white " (click)="ordenarA_Z()">Ordenar de A-Z</button>
+        <button class="bg-[#8bbaf7] border w-45 text-base font-bold rounded-md hover:bg-[#2a7ae2] hover:text-white " (click)="ordenarZ_A()">ordenar de Z-A</button>
+        <button class="bg-[#8bbaf7] border w-45 text-base font-bold rounded-md hover:bg-[#2a7ae2] hover:text-white " (click)="OrdenarMenor()">Ordenar de Menor y Mayor </button>
+        <button class="bg-[#8bbaf7] border w-45 text-base font-bold rounded-md hover:bg-[#2a7ae2] hover:text-white " (click)="ordenarMayor()">Ordenar de Mayor y Menor</button>
+        <button class="bg-[#8bbaf7] border w-45 text-base font-bold rounded-md hover:bg-[#2a7ae2] hover:text-white " (click)="ordenarNacio()">Ordenar por Nacionalidad</button>
+    </div>
+
+
+</div>
+
+
+<router-outlet />

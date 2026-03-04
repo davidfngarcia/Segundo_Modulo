@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ejemplo DOM</title>
+</head>
+<body>
+  <p>Este es un párrafo.</p>
+  <p>Otro párrafo.</p>
+  <div>
+    <p>Un párrafo dentro de un div.</p>
+  </div>
+  <script>
+    // Obtiene todos los elementos <p>
+    const paragraphs = document.getElementsByTagName("p");
+
+    // Itera sobre la colección y muestra el contenido de cada párrafo
+    for (let i = 0; i < paragraphs.length; i++) {
+      console.log(paragraphs[i].textContent);
+    }
+  </script>
+</body>
+</html>

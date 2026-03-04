@@ -1,0 +1,57 @@
+
+<h1 class="font-bold text-2xl items-center text-center ">Gestion de personas</h1>
+<div class="min-h-screen bg-fuchsia-100 flex justify-center items-center gap-35">
+    <div class="w-full max-w-md bg-white p-4 rounded-xl shadow-md">
+        <h1 class="text-2xl font-bold  mb-6 ">Agregar Personas</h1>
+        <form (ngSubmit)="onSubmit()" class="space-y-4">
+            <div>
+                <label for="nombre" class="block text-sm font-medium text-gray-800">Nombre Completo</label>
+                <input id="nombre" type="text" [(ngModel)]="nombre" name="nombre"
+                    class="mt-1 block w-full px-3 py-3 border-gray-500 text-gray-400 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500"
+                    placeholder="nombre y apellido" required />
+            </div>
+
+            <div>
+                <label for="edad" class="block text-sm font-medium text-gray-800">Edad:</label>
+                <input id="edad" type="number" [(ngModel)]="edad" name="edad"
+                    class="mt-1 block w-full px-3 py-3 border-gray-500 text-gray-400 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500"
+                    placeholder="coloca tu edad" min="0" max="100" required />
+            </div>
+            
+            <div>
+                <label for="correoElectronico" class="block text-sm font-medium text-gray-800">Correo
+                    Electronico:</label>
+                <input id="correoElectronico" type="email" [(ngModel)]="correoElectronico" name="email"
+                    class="mt-1 block w-full px-3 py-3 border-gray-500  text-gray-400 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500"
+                    placeholder="coloca tu email" required />
+            </div>
+
+            <div>
+                <label for="comentario" class="block text-sm font-medium text-gray-800">Comentario:</label>
+                <textarea id="comentario" [(ngModel)]="comentario" name="comentario"
+                    class="mt-1 block w-full px-3 py-3 border-gray-500 text-gray-400 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500"
+                    placeholder="coloca tu comentario" required>
+                </textarea>
+            </div>
+
+            <button type="submit"
+                class="w-full bg-blue-500 text-white px-4 rounded-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-offset-2">
+                Agregar Persona
+            </button>
+        </form>
+    </div>
+
+    <div class="overflow-y-auto h-130  ">
+        <h2 class="text-xl font-semibold text-gray-500 ">Personas agregadas</h2>
+        <ul class="space-y-2 ">
+            <li 
+            *ngFor="let i of personas; let idx = index" class="bg-white p-4 rounded shadow-sm border-gray-300 flex justify-between flex-col ">
+                <span class="font-medium">{{i.nombre}}</span><br>
+                <span class="text-gray-600">Edad: {{i.edad}} años</span><br>
+                <span class="text-gray-600">Correo: {{i.correoElectronico}} </span><br>
+                <span class="border border-gray-200 bg-gray-200 rounded-lg text-center">{{i.comentario}} </span><br>
+                <button (click) = "eliminarPersona(idx)" class="bg-red-500 text-white hover:bg-red-700 hover:text-white font-medium" > Eliminar</button>
+            </li>
+        </ul>
+    </div>
+</div>

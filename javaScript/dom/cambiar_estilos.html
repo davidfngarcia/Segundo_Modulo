@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="miElemento" class="estilo-original">Texto con estilo original</div>
+    <button onclick="agregarClase()">Agregar Clase</button>
+    <button onclick="eliminarClase()">Eliminar Clase</button>
+    <button onclick="alternarClase()">Alternar Clase</button>
+
+    <style>
+        .estilo-original {
+            color: black;
+            background-color: white;
+        }
+
+        .resaltado {
+            color: white;
+            background-color: blue;
+        }
+    </style>
+
+    <script>
+        function agregarClase() {
+            const elemento = document.getElementById("miElemento");
+            elemento.classList.add("resaltado");
+        }
+
+        function eliminarClase() {
+            const elemento = document.getElementById("miElemento");
+            elemento.classList.remove("resaltado");
+        }
+
+        function alternarClase() {
+            const elemento = document.getElementById("miElemento");
+            elemento.classList.toggle("resaltado");
+        }
+    </script>
+</body>
+</html>

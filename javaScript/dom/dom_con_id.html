@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Acceso por ID</title>
+</head>
+<body>
+  <h1 id="titulo">Título de la página</h1>
+  <p id="parrafo">Este es un párrafo.</p>
+  <button onclick="cambiarTexto()">Cambiar texto</button>
+
+  <script>
+    function cambiarTexto() {
+      // Accede al elemento con id "parrafo"
+      const parrafo = document.getElementById("parrafo");
+
+      // Modifica su contenido
+      parrafo.textContent = "¡El texto ha sido cambiado!";
+    }
+  </script>
+</body>
+</html>

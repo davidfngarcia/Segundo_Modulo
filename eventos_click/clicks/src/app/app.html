@@ -1,0 +1,14 @@
+<section class="flex justify-center items-center h-screen flex-col">
+    <div class="w-70 h-70 border  " [ngClass]="colorInicial" 
+    (click)="onclick()"
+    (dblclick)="dobleClick()"
+    (mousedown)="presionarClick()"
+    (mouseup)="soltarClick()"
+    (mouseenter)="colocarClick()"
+    (mouseleave)="moverClick()"></div>
+    <h1 class="text-2xl font-semibold">{{colorInicial}}</h1>
+</section>
+
+
+
+<router-outlet />

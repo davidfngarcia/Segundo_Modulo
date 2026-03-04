@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ejemplo addEventListener</title>
+</head>
+<body>
+
+  <button id="myButton">Haz clic aquí</button>
+
+  <script>
+    const button = document.getElementById("myButton");
+
+    function handleClick() {
+      alert("¡Has hecho clic en el botón!");
+    }
+
+    button.addEventListener("click", handleClick);
+  </script>
+
+</body>
+</html>

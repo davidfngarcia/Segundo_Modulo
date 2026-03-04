@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="tarjetas.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="fondo" onclick="contenido(0)">
+        <img src="https://plus.unsplash.com/premium_photo-1668024966086-bd66ba04262f?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cGFpc2FqZXN8ZW58MHx8MHx8fDA%3D"
+        alt="fondo" >
+
+    </div >    
+        <div class="imagenes_tarjetas">
+                <img id="imagenSeleccionada" class="collage"
+                    src="https://png.pngtree.com/background/20230425/original/pngtree-cosmos-flowers-wallpaper-hd-picture-image_2476985.jpg"
+                    onclick="contenido(1)" alt="img1">
+                <img  class="collage" src="https://media.istockphoto.com/id/2166773378/es/foto/autumn-on-lake-gosau-in-salzkammergut-austria.jpg?s=612x612&w=0&k=20&c=qXYzZkmV6xS6aqeJtaKlPoj-hrMXmrnJ3dWBQWY-GAI="
+                    onclick="contenido(2)" alt="img2">
+                <img  class="collage" src="https://thumbs.dreamstime.com/b/flor-rosa-de-loto-en-agua-brillando-la-luz-luna-suave-ilustraci%C3%B3n-cuento-hadas-el-estilo-las-acuarelas-tranquila-escena-del-385587326.jpg"
+                    onclick="contenido(3)" alt="img3">
+                <img  class="collage" src="https://rubenvdj.wordpress.com/wp-content/uploads/2008/08/luna-paisajes-wallpapers-33.jpg"
+                    onclick="contenido(4)" alt="img4">
+        </div>
+        <div id="fullScreen-img" class="fullScreen-img">
+            <div class="texto">
+                <h1 id="titulo">titulo</h1>
+                <p id="descripcion">Descripción </p>
+            </div>
+            <img id="fullScreen-imagen" src="" alt="imagenes">
+            <button onclick="contenido(-1)" class="boton">Cerrar</button>
+        </div>
+    <script src="tarjetas.js"></script>
+</body>
+
+</html> 

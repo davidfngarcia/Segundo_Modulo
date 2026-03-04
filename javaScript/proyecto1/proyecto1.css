@@ -1,0 +1,176 @@
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.titulo{
+    color: rgb(241, 181, 231);
+    font-size: 50px;
+}
+
+#btnAgregar:hover{
+    background-color: rgb(243, 190, 250);
+    color:black;
+}
+
+#btnAgregar{
+    width: 130px;
+    height: 50px; 
+    font-size: 2rem;
+    background-color: rgb(255, 217, 250);
+    color: rgb(207, 106, 207);
+    border: solid 1px rgb(110, 108, 108);
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#tareaInput{
+    width: 100px;
+    height: 50px;
+    text-align: center;
+    font-size: 40px;
+    background-color: rgb(243, 204, 248);
+    color: rgb(207, 106, 207);
+    border: solid 1px rgb(114, 114, 114);
+}
+
+#listaTareas{
+    font-size: 2.6rem;
+    color: rgb(44, 64, 172);
+
+}
+
+#btnEliminarTodas{
+    width: 150px;
+    height: 50px;
+    font-size: 1rem;
+    background-color: rgb(255, 217, 250); 
+    border: solid 1px rgb(114, 114, 114);
+    color: rgb(207, 106, 207);
+
+}
+
+button{
+    width: 90px;
+    height: 50px;
+    border: solid 1px rgb(114, 114, 114);
+    background-color: rgb(243, 204, 248);
+
+}
+
+/* celular */
+ @media (max-width: 720px) {
+    body{
+       margin: 0;
+       padding: 0;
+    }
+    main{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 350px;
+        /* background-color: aqua; */
+    }
+    #tareaInput{
+        width:270px;
+        height:90px;
+        font-size: 1.2rem;
+        text-align: center;
+    }
+    #btnAgregar{
+        height: 75px;
+        width: 150px;
+        font-size: 1.5rem;
+        margin-top: 25px;
+    } 
+    #btnEliminarTodas{
+        background-color: rgb(248, 195, 239);
+        width: 150px;
+        height: 45px;
+        font-size: 1.2rem;
+    }
+
+}
+
+/* tablet */
+@media (min-width: 720px) and (max-width: 1023px){
+    body{
+        margin: 0;
+        padding: 0;
+    }
+    main{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .titulo{
+        font-size: 3.5rem;
+    }
+    #tareaInput{
+        width: 550px;
+        height: 70px;
+        font: size 1.5rem;;
+        gap: 10px;
+    }
+    #btnAgregar{
+        width:250px ;
+        height: 60px;
+        font-size: 1.8rem;
+        margin-top: 40px;
+    }
+    #btnEliminarTodas{
+        width: 210px;
+        height: 60px;
+        font-size: 1.8rem;
+    }
+    button{
+        width: 150px;
+        height: 50px;
+        background-color: rgb(248, 195, 239);
+        font-size: 1.5rem;
+        color: rgb(207, 106, 207);
+    }
+}
+
+/* PC */
+@media (min-width: 1023px){
+    body{
+      margin: 0;
+      padding: 0;
+    }
+    main{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .titulo{
+        font-size: 3rem;
+    }
+    #tareaInput{
+        width: 500px;
+        height: 90px;
+        font-size: 2rem;
+    }
+    #btnAgregar{
+        width: 200px;
+        height: 70px;
+        margin-top: 20px;
+        font-size: 2rem;
+        /* background-color: aquamarine; */
+    }
+    #btnEliminarTodas{
+        width: 190px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+}

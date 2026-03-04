@@ -1,0 +1,13 @@
+.rectangulo{
+    width: 600px;
+    height: 300px;
+    background-color: rgb(26, 26, 238);
+}
+
+.principal{
+    height: 100%;
+    width: 100%;;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

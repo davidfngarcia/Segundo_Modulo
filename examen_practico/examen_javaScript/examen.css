@@ -1,0 +1,54 @@
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contenedor{
+    background-color: rgb(193, 239, 245);
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: solid 2px  rgb(142, 201, 241);
+    border-radius: 10px;
+}
+
+#tareaInput{
+    width: 250px;
+    height: 30px;
+    margin: 10px;
+   
+}
+
+li{
+    font-size: 30px;
+    list-style: decimal;
+}
+
+#btnAgregar:hover{
+    background-color: rgb(132, 231, 248);
+    color: aliceblue;
+}
+
+#btnAgregar{
+    height: 30px;
+    width: 80px;
+    border: solid 1px rgb(144, 180, 247);
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+button:hover{
+    background-color: rgb(132, 231, 248);
+    color: aliceblue;
+}
+
+button{
+    height: 30px;
+    width: 80px;
+    border: solid 1px rgb(144, 180, 247);
+    border-radius: 10px;
+    font-size: 15px;
+}

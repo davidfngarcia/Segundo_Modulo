@@ -1,0 +1,10 @@
+{
+    "angular-schematics.angularDisableProjectPathCheck": true,
+    "angular-schematics.schematicsDefaultOptions": {
+        "angular-*": {
+            "externalTemplate": true,
+            "skipStyle": true
+        }
+    },
+    "git.ignoreLimitWarning": true
+}

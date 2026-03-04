@@ -1,0 +1,25 @@
+<section class="flex  justify-center items-center h-screen">
+    <div class="bg-black w-70 h-135 flex flex-col justify-center items-center gap-3">
+        <div class="border border-white   rounded-full w-40 h-40"
+            [ngClass]="primerCirculo ===true ? 'bg-gray-500': 'bg-green-500'" 
+            (mouseenter)="primerCirculo=false"
+            (mouseleave)="primerCirculo= true">
+
+        </div>
+
+        <div class="border border-white   rounded-full w-40 h-40"
+            [ngClass]="segundoCirculo ===true ? 'bg-gray-500': 'bg-yellow-500'" 
+            (mouseenter)="segundoCirculo=false"
+            (mouseleave)="segundoCirculo= true">
+        </div>    
+        
+        <div class="border border-white   rounded-full w-40 h-40"
+            [ngClass]="tercerCirculo === true ? 'bg-gray-500': 'bg-red-500'" 
+            (mouseenter)="tercerCirculo=false"
+            (mouseleave)="tercerCirculo=true">
+        </div>
+    </div>        
+</section>
+
+
+<router-outlet />
